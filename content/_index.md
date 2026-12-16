@@ -9,6 +9,4 @@ At Clark University, I worked as a system administrator and teaching assistant f
 
 Hi! I’m Isaac, a computer science PhD student at [Northeastern University](https://www.khoury.northeastern.edu/people/isaac-khor/), advised by [Peter Desnoyers](https://www.khoury.northeastern.edu/people/peter-desnoyers/). I study operating systems and distributed storage.
 
-My current work looks at how much I/O a single request generates in a replicated storage system, and how well caches serve different workloads on content delivery networks.
-
-I’ve been writing software since 2012, from Linux kernel code to [Firefox extensions](/projects/better-ff-reader/).
+My current work focuses on CDN systems, specifically on caching and workload analysis on the edge. I also have other ongoing projects analysing distributed storage systems in terms of efficiency and work with novel hardware and protocols like CXL and XBS.
