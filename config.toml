@@ -1,24 +1,13 @@
-baseurl = "https://isaackhor.com/"
-languageCode = "en-gb"
-title = "Isaac Khor"
-
-buildDrafts = false
-enableRobotsTXT = true
-pygmentsCodefences = true
+baseURL = "https://isaackhor.com/"
 defaultContentLanguage = "en-gb"
-sectionPagesMenu = "main"
-
-rssLimit = 60
-
-# Pagination
-paginate = 60
-paginatePath = "page"
+title = "Isaac Khor"
+enableRobotsTXT = true
+buildDrafts = false
 
 [permalinks]
   blog = "/blog/:year/:title/"
 
-[Params]
-  DateForm = "2 Jan 2006"
-  github = "https://github.com/IsaacKhor"
+[params]
+  description = "Isaac Khor’s research on distributed systems, storage and content delivery, along with projects and writing."
   rssurl = "/blog/index.xml"
-
+  scholar = "https://scholar.google.com/citations?hl=en&user=Rx-F_H8AAAAJ"

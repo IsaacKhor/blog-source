@@ -2,8 +2,6 @@
 title = "Better FF Reader"
 +++
 
-## Better Firefox Reader
-
 {{< figure src="reader-mode-screenshot.png" title="Reader mode screenshot." >}}
 
 This Firefox extension adds a toolbar that functions just like the built-in reader mode.

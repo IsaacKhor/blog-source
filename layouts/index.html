@@ -1,1 +1,28 @@
-Under construction. Contact me at contact@thisdomain or @isaackhor on instagram. 
+{{ define "main" }}
+  <h1 class="name">{{ .Title }}</h1>
+  <div class="prose">
+    {{ .Content }}
+    <p class="profiles">
+      <a href="{{ site.Params.scholar }}">Google Scholar</a>
+      <a href="https://github.com/IsaacKhor/">GitHub</a>
+      <a href="https://www.linkedin.com/in/isaackhor/">LinkedIn</a>
+      <a href="mailto:contact@isaackhor.com">Email</a>
+    </p>
+  </div>
+  <section id="papers">
+    <h2><a href="/papers/">Papers</a></h2>
+    {{ partial "entries.html" (dict "level" 3 "entries" (partialCached "site-data.html" .).papers) }}
+  </section>
+  <section id="projects">
+    <h2>Selected Projects <a class="more" href="/projects/">[All projects]</a></h2>
+    {{ partial "entries.html" (dict "level" 3 "entries" (first 3 (partialCached "site-data.html" .).projects)) }}
+  </section>
+  <section id="writings">
+    <h2><a href="/blog/">Writings</a></h2>
+    {{ partial "writings.html" (first 5 (where site.RegularPages "Section" "blog")) }}
+  </section>
+  <section>
+    <h2>Background</h2>
+    <div class="prose">{{ .Params.background | markdownify }}</div>
+  </section>
+{{ end }}

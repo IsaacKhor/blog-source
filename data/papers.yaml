@@ -1,0 +1,53 @@
+- id: speculative-revalidation
+  title: "Don’t Wait for the Miss: A Speculative Approach to CDN Asset Revalidation"
+  authors: Isaac Khor, Suleman Ahmad, Yirong Wang, Peter Desnoyers, Avani Wildani
+  label: EuroSys ’27
+  color: blue
+  note: Accepted for presentation at EuroSys 2027.
+  links:
+    - { text: Artifact, url: 'https://github.com/IsaacKhor/eurosys27_speculative_revalidation_artifact' }
+
+- id: 2dio
+  title: "2DIO: Configurable and Cache-Accurate Trace Generation for Storage Benchmarking"
+  authors: Yirong Wang, Isaac Khor, Peter Desnoyers
+  label: EuroSys ’26
+  color: blue
+  links:
+    - { text: DOI, url: 'https://doi.org/10.1145/3767295.3769391' }
+
+- id: object-store
+  title: A Fast, Efficient, and Strongly-Consistent Object Store
+  authors: Shuwen Sun, Isaac Khor, Ji-Yong Shin, Peter Desnoyers
+  label: SoCC ’25
+  color: green
+  links:
+    - { text: DOI, url: 'https://doi.org/10.1145/3772052.3772272' }
+
+- id: presight
+  title: "PreSight: A Vision for an Instantaneous Web"
+  authors: Isaac Khor, Suleman Ahmad, Avani Wildani
+  label: PACMI ’24
+  color: purple
+  links:
+    - { text: DOI, url: 'https://doi.org/10.1145/3704742.3704962' }
+    - { text: Cloudflare, url: 'https://research.cloudflare.com/khor2024/' }
+
+- id: erosion
+  title: Predicting Erosion Channel First Passage with Machine Learning
+  authors: Isaac Khor, Li Han, Arshad Kudrolli
+  label: APS ’21
+  color: yellow
+  note: Oral presentation at the APS March Meeting, 19 March 2021.
+  links:
+    - { text: Abstract, url: 'https://meetings-archive.aps.org/mar/2021/x05/2/' }
+
+# Descriptive working titles; no public manuscripts or confirmed author lists.
+- id: cdn-workloads
+  title: CDN Workload Characteristics
+  label: Unpublished
+  note: A comparison of request patterns, cache freshness and partial downloads across content delivery networks.
+
+- id: distributed-io
+  title: Distributed I/O Efficiency Analysis
+  label: Unpublished
+  note: Tracing writes across replicas to measure the I/O cost of each client operation.

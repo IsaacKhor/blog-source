@@ -1,6 +1,4 @@
 +++
-title = "Blog"
-weight = 1
+title = "Writings"
+aliases = ["/writings/", "/blog/page/1/"]
 +++
-
-Subscribe to the RSS feed [here](index.xml).

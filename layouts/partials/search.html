@@ -1,0 +1,20 @@
+<div class="search" role="search" hidden>
+  <button type="button" aria-label="Open search" aria-expanded="false" aria-controls="query">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5 5"/>
+    </svg>
+    <svg class="close-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg>
+  </button>
+  <input id="query" type="search" placeholder="Search" aria-label="Search papers, projects and writings" aria-controls="results" autocomplete="off">
+  <div id="results" hidden>
+    {{ range $section := slice "papers" "projects" }}
+      {{ range index (partialCached "site-data.html" .) $section }}
+        <a href="/{{ $section }}/#{{ .id }}" data-keywords="{{ .authors }} {{ .note }} {{ .label }}">{{ .title }} <small>{{ $section | title }}</small></a>
+      {{ end }}
+    {{ end }}
+    {{ range where site.RegularPages "Section" "blog" }}
+      <a href="{{ .RelPermalink }}" data-keywords="{{ .Summary | plainify }}">{{ .Title }} <small>Writings</small></a>
+    {{ end }}
+    <p role="status">No results</p>
+  </div>
+</div>

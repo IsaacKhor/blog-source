@@ -1,0 +1,61 @@
+- id: lsvd
+  title: LSVD
+  label: C++
+  color: yellow
+  note: A log-structured virtual disk backed by an object store.
+  links:
+    - { text: GitHub, url: 'https://github.com/CCI-MOC/lsvd-rbd' }
+
+- id: zstore
+  title: ZStore
+  label: C
+  color: slate
+  note: An experimental distributed key-value store built on zoned namespace SSDs.
+  links:
+    - { text: GitHub, url: 'https://github.com/IsaacKhor/zstore' }
+
+- id: better-ff-reader
+  title: Better FF Reader
+  label: JavaScript
+  color: yellow
+  note: A customisable reader mode for Firefox. It can open selected sites in reader mode automatically and apply your own CSS.
+  links:
+    - { text: Details, url: /projects/better-ff-reader/ }
+    - { text: GitHub, url: 'https://github.com/IsaacKhor/better-ff-reader/' }
+
+- id: linuxptp
+  title: LinuxPTP
+  label: C
+  color: slate
+  note: An implementation of the Precision Time Protocol for synchronising clocks on Linux.
+  links:
+    - { text: Website, url: 'https://www.linuxptp.org/' }
+
+- id: tridactyl
+  title: Tridactyl
+  label: TypeScript
+  color: blue
+  note: A Vim-style interface for Firefox and a successor to Vimperator.
+  links:
+    - { text: GitHub, url: 'https://github.com/tridactyl/tridactyl' }
+
+- id: xivanalysis
+  title: XIVAnalysis
+  label: TypeScript
+  color: blue
+  note: Analyses Final Fantasy XIV combat logs and suggests ways to improve performance.
+  links:
+    - { text: Website, url: 'https://xivanalysis.com/' }
+    - { text: GitHub, url: 'https://github.com/xivanalysis/xivanalysis' }
+
+- id: cljtinyc
+  title: CljTinyC
+  label: Clojure
+  color: green
+  note: A compiler for a subset of C99 that I wrote in Clojure for a compilers course.
+  links:
+    - { text: GitHub, url: 'https://github.com/IsaacKhor/cljtinyc' }
+
+- id: autograder
+  title: Clark CS Autograder
+  note: I ran the autograding infrastructure for several computer science courses at Clark University. Contact the department for access.

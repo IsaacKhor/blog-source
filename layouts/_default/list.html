@@ -1,14 +1,11 @@
-{{ partial "head.html" . }}
-
-<main id="main">
-  <article class="article">
-    <header class="article-header">
-      <h2 class="article-header__title"></h2>
-    </header>
-    <div class="article__content">
-      {{ .Content }}
-    </div>
-  </article>
-</main>
-
-{{ partial "footer.html" . }}
+{{ define "main" }}
+  <h1>{{ .Title }}{{ if eq .Section "papers" }} <a class="more" href="{{ site.Params.scholar }}">[Google Scholar]</a>{{ end }}</h1>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  {{ if eq .Section "papers" }}
+    {{ partial "entries.html" (dict "level" 2 "entries" (partialCached "site-data.html" .).papers) }}
+  {{ else if and (eq .Section "projects") (eq . .FirstSection) }}
+    {{ partial "entries.html" (dict "level" 2 "entries" (partialCached "site-data.html" .).projects) }}
+  {{ else if .Pages }}
+    {{ partial "writings.html" .Pages }}
+  {{ end }}
+{{ end }}

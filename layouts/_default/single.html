@@ -1,14 +1,7 @@
-{{ partial "head.html" . }}
-
-<main id="main">
-  <article class="article">
-    <header class="article-header">
-      <h2 class="article-header__title"></h2>
-    </header>
-    <div class="article__content">
-      {{ .Content }}
-    </div>
+{{ define "main" }}
+  <article>
+    <h1>{{ .Title }}</h1>
+    {{ with .Date }}<time datetime="{{ .Format "2006-01-02" }}">{{ .Format "2 January 2006" }}</time>{{ end }}
+    <div class="prose">{{ .Content }}</div>
   </article>
-</main>
-
-{{ partial "footer.html" . }}
+{{ end }}

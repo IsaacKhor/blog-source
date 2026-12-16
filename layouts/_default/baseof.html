@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ site.Params.rssurl }}">
+  <link rel="stylesheet" href="/res/custom.css">
+  <script defer src="/res/search.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <nav aria-label="Main">
+      <a href="/" {{ if .IsHome }}aria-current="page"{{ end }}>Home</a>
+      {{ range slice "blog" "projects" "papers" }}
+        {{ with site.GetPage . }}
+          <a href="{{ .RelPermalink }}" {{ if eq $.Section .Section }}aria-current="{{ if eq $.RelPermalink .RelPermalink }}page{{ else }}true{{ end }}"{{ end }}>{{ .Title }}</a>
+        {{ end }}
+      {{ end }}
+      <a href="{{ site.Params.rssurl }}">RSS</a>
+    </nav>
+    {{ partial "search.html" . }}
+  </header>
+  <main id="main">{{ block "main" . }}{{ end }}</main>
+  <footer>© {{ site.Title }} · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></footer>
+</body>
+</html>

@@ -1,11 +1,4 @@
-{{ partial "head.html" . }}
-
-<main id="main" class="main">
-  <article class="article">
-    <div class="article__content">
-      You seem to have accessed an inaccesible URL; there is nothing here (Error 404: resource not found).
-    </div>
-  </article>
-</main>
-
-{{ partial "footer.html" . }}
+{{ define "main" }}
+  <h1>Page not found</h1>
+  <p>That page doesn’t exist. <a href="/">Return home</a>.</p>
+{{ end }}

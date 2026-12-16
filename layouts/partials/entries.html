@@ -1,0 +1,15 @@
+{{ $level := .level }}
+{{ range .entries }}
+  <article class="entry" id="{{ .id }}">
+    <div class="row">
+      <div class="heading">
+        <div role="heading" aria-level="{{ $level }}" class="entry-title"><a class="anchor" aria-label="Permalink to {{ .title }}" href="#{{ .id }}">#</a>{{ .title }}</div>
+        {{- $title := .title -}}
+        {{ range .links }} <a class="resource" href="{{ .url }}" aria-label="{{ .text }}: {{ $title }}">[{{ .text }}]</a>{{ end }}
+      </div>
+      {{ if .label }}<span class="badge{{ with .color }} {{ . }}{{ end }}">{{ .label }}</span>{{ end }}
+    </div>
+    {{ with .authors }}<p>{{ . }}</p>{{ end }}
+    {{ with .note }}<p>{{ . }}</p>{{ end }}
+  </article>
+{{ end }}
